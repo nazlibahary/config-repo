@@ -1,3 +1,4 @@
+
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: dev
@@ -5,5 +6,5 @@ resources:
   - ../../base
 images:
   - name: myapp
-    newName: myapp
-    newTag: local
+    newName: ghcr.io/nazlibahary/myapp
+    newTag: 0ca14ef169c5429c86227f1aadaad5f7781e85df
