@@ -7,4 +7,4 @@ resources:
 images:
   - name: myapp
     newName: ghcr.io/nazlibahary/myapp
-    newTag: 86b862ae6d38eabf26c84e937104fe3ffbfccf48
+    newTag: f6391405d062542742b1470d287e6ff902ed7566
